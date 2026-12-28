@@ -15,7 +15,7 @@ A compact, 3D-printable digital chess clock built around an Arduino Nano, a 1602
 
 
 
-Standalone Arduino sketches for component testing, hardware validation and troubleshooting.
+Standalone Arduino sketches for component testing, hardware validation, and troubleshooting.
 
 
 
@@ -25,13 +25,15 @@ Standalone Arduino sketches for component testing, hardware validation and troub
 
 | \[Active Buzzer Calibration](tools/ActiveBuzzerCalibration/) | Configure and compare active buzzer notification patterns with persistent EEPROM presets. |
 
+| \[Button Test](tools/ButtonTest/) | Test individual button inputs, debouncing, and press detection. |
+
+| \[Buzzer Identification](tools/BuzzerIdentification/) | Identify active and passive buzzers through DC and variable-frequency tests. |
+
 | \[Clock Hardware Test](tools/ClockHardwareTest/) | Verify integrated LCD operation and all five button inputs. |
 
-| \[LCD Signal Tester](tools/LCDSignalTester/) | Diagnose individual LCD data and control connections without removing the installed jumper wires. |
+| \[LCD Signal Tester](tools/LCDSignalTester/) | Diagnose individual LCD data and control signal connections without removing installed jumper wires. |
 
 | \[LCD Test](tools/LCDTest/) | Verify basic LCD initialization and character display. |
-
-| \[Button Test](tools/ButtonTest/) | Test button inputs, debouncing and press detection independently. |
 
 
 

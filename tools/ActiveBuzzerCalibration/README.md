@@ -1,4 +1,4 @@
-# Buzzer Calibration
+# Active Buzzer Calibration
 
 A standalone Arduino utility for experimenting with active buzzer notification patterns through the Serial Monitor.
 
@@ -32,7 +32,7 @@ Verify the buzzer's voltage and current requirements before connecting it. Use a
 
 ## Getting Started
 
-1. Open `BuzzerCalibration.ino` in Arduino IDE.
+1. Open `ActiveBuzzerCalibration.ino` in Arduino IDE.
 2. Select the appropriate board and port.
 3. Upload the sketch.
 4. Open Serial Monitor.
